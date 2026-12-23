@@ -1,0 +1,151 @@
+{
+ "activeGraphId": 1,
+ "authors": "Earth Rally",
+ "currentGraphID": 1,
+ "date": 0,
+ "debugEnabled": false,
+ "description": "Empty: earthRally/core.lua starts the rally.",
+ "difficulty": 40,
+ "frecency": {},
+ "graphs": {
+  "1": {
+   "description": "",
+   "dirty": false,
+   "links": [],
+   "name": "Earth Rally",
+   "nodes": {},
+   "showTab": true,
+   "type": "graph",
+   "variables": {
+    "customVariableOrder": [],
+    "list": []
+   },
+   "viewPos": [
+    -34.70026397705078,
+    95.40007019042969
+   ],
+   "viewZoom": 1.4999998807907104
+  },
+  "3": {
+   "description": "",
+   "dirty": false,
+   "isStateGraph": true,
+   "links": [
+    [
+     5,
+     "flow",
+     4,
+     "flow",
+     false
+    ]
+   ],
+   "name": "States",
+   "nodes": {
+    "4": {
+     "data": {},
+     "dynamicMode": "repeat",
+     "hiddenPins": {
+      "p_in": {
+       "flow": false
+      },
+      "p_out": {
+       "fail": false,
+       "success": false
+      }
+     },
+     "pins": [
+      [
+       "out",
+       "state",
+       "success",
+       null,
+       "This is a flow pin."
+      ],
+      [
+       "out",
+       "state",
+       "fail",
+       null,
+       "This is a flow pin."
+      ],
+      [
+       "in",
+       "state",
+       "flow",
+       null,
+       "This is a flow pin."
+      ]
+     ],
+     "pos": [
+      374,
+      -6
+     ],
+     "targetGraphId": 1,
+     "type": "states/stateNode"
+    },
+    "5": {
+     "data": {},
+     "dynamicMode": "repeat",
+     "hiddenPins": {
+      "p_in": {},
+      "p_out": {
+       "flow": false
+      }
+     },
+     "pos": [
+      -4,
+      -6
+     ],
+     "type": "states/stateEntry"
+    },
+    "6": {
+     "data": {},
+     "dynamicMode": "repeat",
+     "hiddenPins": {
+      "p_in": {
+       "flow": false
+      },
+      "p_out": {}
+     },
+     "pins": [
+      [
+       "in",
+       "state",
+       "flow",
+       null,
+       "This is a flow pin."
+      ]
+     ],
+     "pos": [
+      794,
+      -6
+     ],
+     "transitionName": "",
+     "type": "states/stateExit"
+    }
+   },
+   "showTab": true,
+   "type": "graph",
+   "variables": {
+    "customVariableOrder": {},
+    "list": {}
+   },
+   "viewPos": [
+    -200,
+    -200
+   ],
+   "viewZoom": 1
+  }
+ },
+ "isScenario": false,
+ "macros": {},
+ "name": "Earth Rally",
+ "savedDir": "/lua/ge/extensions/earthRally/",
+ "savedFilename": "scenario.flow.json",
+ "stateGraphId": 3,
+ "variables": {
+  "customVariableOrder": [],
+  "list": []
+ },
+ "version": 0.2
+}

@@ -1,0 +1,10 @@
+{
+"earthRally_window": {
+"cat": "gameplay",
+"order": 95,
+"ctx": "tlua",
+"onDown": "if earthRally_core then earthRally_core.toggleWindow() end",
+"title": "Earth Rally: show / hide the window",
+"desc": "Shows or hides the Earth Rally window"
+}
+}

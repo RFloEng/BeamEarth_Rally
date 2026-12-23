@@ -1,0 +1,6 @@
+{
+  "displayName": "Keyboard",
+  "bindings":[
+    {"control":"ctrl alt y", "action":"earthRally_window"}
+  ]
+}
